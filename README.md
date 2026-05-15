@@ -1,2 +1,1 @@
-# aula-1-mod-3-cesar-ia-seg-2
-Exercício 2 do módulo 3
+# aula-1-exercicio-2
